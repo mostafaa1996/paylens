@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">PayLens: from payment events to financial reconciliation</title>
+<desc id="desc">A Python simulator sends events through Azure Event Hubs and financial CSV files through ADLS Gen2. Azure SQL supplies reference data. Databricks processes Bronze, Silver and Gold Delta tables for capture, payout and bank reconciliation. Power BI reporting is planned.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1829"/><stop offset="1" stop-color="#142F43"/></linearGradient><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#52D4C8" stroke-width="1.5"/></marker></defs>
+<rect width="1600" height="1000" rx="24" fill="url(#bg)"/>
+<g font-family="Arial">
+<text x="64" y="61" font-size="18" fill="#52D4C8" font-weight="600">DEPI  /  DATA ENGINEERING GRADUATION PROJECT</text>
+<text x="64" y="141" font-size="76" fill="#FFFFFF" font-weight="700">PayLens</text>
+<text x="66" y="190" font-size="32" fill="#D5E2EE" font-weight="500">Follow the payment. Reconcile the money.</text>
+<rect x="1170" y="70" width="366" height="112" rx="16" fill="#19384A" stroke="#356071"/>
+<text x="1194" y="108" font-size="20" fill="#52D4C8" font-weight="700">STREAMING + BATCH</text>
+<text x="1194" y="145" font-size="21" fill="#D5E2EE" font-weight="400">One analytical payment lifecycle</text>
+<path d="M64 225H1536" stroke="#345064"/>
+<text x="64" y="265" font-size="17" fill="#86A5BB" font-weight="600">THE BUSINESS JOURNEY</text>
+<rect x="64" y="287" width="268" height="66" rx="16" fill="#16364A" stroke="#356071"/>
+<text x="82" y="329" font-size="19" fill="#52D4C8" font-weight="700">01</text>
+<text x="124" y="329" font-size="24" fill="#FFFFFF" font-weight="600">Authorization</text>
+<path d="M337 320H357" stroke="#52D4C8" stroke-width="2" marker-end="url(#arrow)" fill="none"/>
+<rect x="365" y="287" width="268" height="66" rx="16" fill="#16364A" stroke="#356071"/>
+<text x="383" y="329" font-size="19" fill="#52D4C8" font-weight="700">02</text>
+<text x="425" y="329" font-size="24" fill="#FFFFFF" font-weight="600">Capture</text>
+<path d="M638 320H658" stroke="#52D4C8" stroke-width="2" marker-end="url(#arrow)" fill="none"/>
+<rect x="666" y="287" width="268" height="66" rx="16" fill="#16364A" stroke="#356071"/>
+<text x="684" y="329" font-size="19" fill="#52D4C8" font-weight="700">03</text>
+<text x="726" y="329" font-size="24" fill="#FFFFFF" font-weight="600">Settlement</text>
+<path d="M939 320H959" stroke="#52D4C8" stroke-width="2" marker-end="url(#arrow)" fill="none"/>
+<rect x="967" y="287" width="268" height="66" rx="16" fill="#16364A" stroke="#356071"/>
+<text x="985" y="329" font-size="19" fill="#52D4C8" font-weight="700">04</text>
+<text x="1027" y="329" font-size="24" fill="#FFFFFF" font-weight="600">Payout</text>
+<path d="M1240 320H1260" stroke="#52D4C8" stroke-width="2" marker-end="url(#arrow)" fill="none"/>
+<rect x="1268" y="287" width="268" height="66" rx="16" fill="#16364A" stroke="#356071"/>
+<text x="1286" y="329" font-size="19" fill="#52D4C8" font-weight="700">05</text>
+<text x="1328" y="329" font-size="24" fill="#FFFFFF" font-weight="600">Bank credit</text>
+<text x="64" y="405" font-size="18" fill="#52D4C8" font-weight="700">01  GENERATE &amp; INGEST</text>
+<text x="577" y="405" font-size="18" fill="#52D4C8" font-weight="700">02  PROCESS IN DATABRICKS</text>
+<text x="1090" y="405" font-size="18" fill="#52D4C8" font-weight="700">03  CONNECT THE EVIDENCE</text>
+<rect x="64" y="430" width="450" height="126" rx="16" fill="#152D41" stroke="#2A4559"/>
+<text x="86" y="458" font-size="14" fill="#86A5BB" font-weight="700">STREAM</text>
+<text x="86" y="491" font-size="26" fill="#FFFFFF" font-weight="600">Payment simulator</text>
+<text x="86" y="518" font-size="19" fill="#D5E2EE" font-weight="400">Python + PySide6</text>
+<text x="86" y="542" font-size="19" fill="#D5E2EE" font-weight="400">JSON events to Azure Event Hubs</text>
+<rect x="64" y="574" width="450" height="126" rx="16" fill="#152D41" stroke="#2A4559"/>
+<text x="86" y="602" font-size="14" fill="#86A5BB" font-weight="700">BATCH</text>
+<text x="86" y="635" font-size="26" fill="#FFFFFF" font-weight="600">Financial reports</text>
+<text x="86" y="662" font-size="19" fill="#D5E2EE" font-weight="400">Settlements, payouts, allocations</text>
+<text x="86" y="686" font-size="19" fill="#D5E2EE" font-weight="400">Bank statements to ADLS Gen2</text>
+<rect x="64" y="718" width="450" height="126" rx="16" fill="#152D41" stroke="#2A4559"/>
+<text x="86" y="746" font-size="14" fill="#86A5BB" font-weight="700">REFERENCE</text>
+<text x="86" y="779" font-size="26" fill="#FFFFFF" font-weight="600">Azure SQL Database</text>
+<text x="86" y="806" font-size="19" fill="#D5E2EE" font-weight="400">Merchants, accounts, customers</text>
+<text x="86" y="830" font-size="19" fill="#D5E2EE" font-weight="400">Payment methods + terminals</text>
+<rect x="577" y="430" width="450" height="126" rx="16" fill="#152D41" stroke="#2A4559"/>
+<rect x="577" y="448" width="5" height="90" rx="2" fill="#E6AE79"/>
+<text x="601" y="461" font-size="17" fill="#E6AE79" font-weight="700">BRONZE</text>
+<text x="601" y="497" font-size="26" fill="#FFFFFF" font-weight="600">Preserve the source</text>
+<text x="601" y="531" font-size="20" fill="#D5E2EE" font-weight="400">Raw JSON + CSV ingestion</text>
+<rect x="577" y="574" width="450" height="126" rx="16" fill="#152D41" stroke="#2A4559"/>
+<rect x="577" y="592" width="5" height="90" rx="2" fill="#CDDCE6"/>
+<text x="601" y="605" font-size="17" fill="#CDDCE6" font-weight="700">SILVER</text>
+<text x="601" y="641" font-size="26" fill="#FFFFFF" font-weight="600">Validate &amp; separate</text>
+<text x="601" y="675" font-size="20" fill="#D5E2EE" font-weight="400">Clean records + violation reasons</text>
+<rect x="577" y="718" width="450" height="126" rx="16" fill="#152D41" stroke="#2A4559"/>
+<rect x="577" y="736" width="5" height="90" rx="2" fill="#F1CF79"/>
+<text x="601" y="749" font-size="17" fill="#F1CF79" font-weight="700">GOLD</text>
+<text x="601" y="785" font-size="26" fill="#FFFFFF" font-weight="600">Model the business</text>
+<text x="601" y="819" font-size="20" fill="#D5E2EE" font-weight="400">Payment facts + reconciliation</text>
+<rect x="1090" y="430" width="446" height="104" rx="16" fill="#173B49" stroke="#326568"/>
+<text x="1112" y="471" font-size="25" fill="#FFFFFF" font-weight="600">Capture / settlement</text>
+<text x="1112" y="507" font-size="19" fill="#D5E2EE" font-weight="400">Was the captured amount reported?</text>
+<rect x="1090" y="554" width="446" height="104" rx="16" fill="#173B49" stroke="#326568"/>
+<text x="1112" y="595" font-size="25" fill="#FFFFFF" font-weight="600">Settlement / payout</text>
+<text x="1112" y="631" font-size="19" fill="#D5E2EE" font-weight="400">Was the net balance allocated?</text>
+<rect x="1090" y="678" width="446" height="104" rx="16" fill="#173B49" stroke="#326568"/>
+<text x="1112" y="719" font-size="25" fill="#FFFFFF" font-weight="600">Payout / bank</text>
+<text x="1112" y="755" font-size="19" fill="#D5E2EE" font-weight="400">Did the transfer reach the account?</text>
+<rect x="1090" y="800" width="446" height="44" rx="10" fill="#22384B" stroke="#4B6276"/>
+<text x="1112" y="829" font-size="19" fill="#AEC4D6" font-weight="400">NEXT: Power BI dashboards &amp; analytics</text>
+<path d="M526 636H561" stroke="#52D4C8" stroke-width="2" marker-end="url(#arrow)" fill="none"/>
+<path d="M1039 636H1074" stroke="#52D4C8" stroke-width="2" marker-end="url(#arrow)" fill="none"/>
+<path d="M64 882H1536" stroke="#345064"/>
+<text x="64" y="949" font-size="43" fill="#52D4C8" font-weight="700">6</text>
+<text x="116" y="946" font-size="22" fill="#FFFFFF" font-weight="500">event families</text>
+<text x="437" y="949" font-size="43" fill="#52D4C8" font-weight="700">4</text>
+<text x="489" y="946" font-size="22" fill="#FFFFFF" font-weight="500">financial file types</text>
+<text x="810" y="949" font-size="43" fill="#52D4C8" font-weight="700">6</text>
+<text x="862" y="946" font-size="22" fill="#FFFFFF" font-weight="500">SQL reference tables</text>
+<text x="1183" y="949" font-size="43" fill="#52D4C8" font-weight="700">3</text>
+<text x="1235" y="946" font-size="22" fill="#FFFFFF" font-weight="500">reconciliation stages</text>
+</g></svg>
